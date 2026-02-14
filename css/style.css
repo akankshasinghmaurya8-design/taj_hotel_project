@@ -1,0 +1,324 @@
+#bg-video
+{
+    transform: scale(1.2);
+}
+
+.myline::after{
+    content: "";
+    width:80px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    top:57px;
+    left:220px;
+}
+.myline1::before{
+    content: "";
+    width:80px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position:absolute;
+    left:1050px;
+    top:57px;
+
+}
+.myline3::after{
+    content: "";
+    width:60px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    top:80px;
+    left:160px;
+}
+.myline4::after{
+    content: "";
+    width:50px;
+    height: 1px;
+    background-color: rgb(238, 227, 227);
+    display: block;
+    position:absolute;
+    left:30px;
+    top:30px;
+
+}
+.myline5::after{
+    content: "";
+    width:50px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position:absolute;
+    left:30px;
+    top:30px;
+
+}
+.myline6::before{
+    content: "";
+    width:70px;
+    height: 1px;
+    background-color: rgb(238, 230, 230);
+    display: block;
+    position:absolute;
+    left:-70px;
+    top:25px;
+}
+.shadow{
+   position:absolute;
+    top:300px;
+    left:125px;
+    background-color: white;
+    box-shadow: 0px 0px 20px rgb(26, 25, 25) !important;
+    
+}
+
+.head1{
+    position:absolute;
+    top:370px;
+    left:170px;
+    background-color: white;
+    box-shadow: 0px 0px 20px rgb(26, 25, 25) !important;
+    
+}
+.head2{
+    position:absolute;
+    top:360px;
+    left:120px;
+    background-color: white;
+    box-shadow:  0px 0px 20px rgb(26, 25, 25) !important;
+}
+.head3{
+    position:absolute;
+    top:360px;
+    left:120px;
+    background-color: white;
+    box-shadow:  0px 0px 20px rgb(26, 25, 25) !important;
+}
+.head4{
+    position:absolute;
+    top:360px;
+    left:120px;
+    background-color: white;
+    box-shadow:  0px 0px 20px rgb(26, 25, 25) !important;
+}
+.head5{
+    position:absolute;
+    top:370px;
+    left:170px;
+    background-color: white;
+    box-shadow:  0px 0px 20px rgb(26, 25, 25) !important;
+}
+.slide1{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide1.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide2{
+    height: 108vh;
+    background-image:linear-gradient(rgba(29, 29, 29, 0.7),rgba(24, 23, 24, 0.7))
+    ,url(../images/slide2.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide3{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide3.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide4{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide4.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide5{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))  
+      ,url(../images/slide5.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide6{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide6.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide7{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide7.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide8{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide8.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.slide9{
+    height: 108vh;
+    background-image:linear-gradient(rgba(0,0,0,1.5),rgba(13, 13, 13, 0.7))
+    ,url(../images/slide10.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+
+.box1{
+    height: 550px;
+    width:300px;
+    background-color: rgba(0,0,0,0.3);
+    margin-bottom: 50px;
+    text-align:center;
+}
+.box2{
+    height: 550px;
+    width:300px;
+    background-color: rgba(0,0,0,0.3);
+    margin-bottom: 50px;
+    text-align:center;
+}
+/* ----------------------------------------------footer accordian------------------------------------------------ */
+.accordion-button:focus{
+    box-shadow: none !important;
+}
+.accordion-button:not(.collapsed)::after {
+    background-image: none;
+     content: "-";
+    color: white;
+    font-size: 40px;
+    position: absolute;
+    z-index: 99999 !important;
+    right:20px;
+
+}
+.accordion-button::after{
+    content: "+";
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    z-index: 99999 !important;
+    right:20px;
+}
+/*....................................desig css..................................*/
+.BG{
+    height: 108vh;
+    background-image:url(../images/back.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.mylineI::after{
+    content: "";
+    width:80px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    top:30px;
+    left:350px;
+}
+.mylineII::before{
+    content: "";
+    width:80px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position:absolute;
+    left:900px;
+    top:30px;
+
+}
+.tab1{
+    position:absolute;
+    top:380px;
+    left:20px;
+
+}
+.mylineIII::after{
+    content: "";
+    width:30px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    top:257px;
+    left:5px;
+}
+.mylineIV::before{
+    content: "";
+    width:30px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position:absolute;
+    left:320px;
+    top:257px;
+
+}
+/*--------------------------------------HOTELS----------------------------------------------*/
+.BG1{
+    height: 108vh;
+    background-image:url(../images/tajhotel.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+
+}
+/*-----------------------------------exeperience-------------------------------------------*/
+.BG2{
+    height: 108vh;
+    background-image:url(../images/exe.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+.mylineX::after{
+    content: "";
+    width:80px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    top:30px;
+    left:220px;
+}
+.myline1X2::before{
+    content: "";
+    width:80px;
+    height: 1px;
+    background-color: black;
+    display: block;
+    position:absolute;
+    left:1000px;
+    top:30px;
+
+}
+/*--------------------------------------offers--------------------*/
+.BG3{
+    height: 108vh;
+    background-image:url(../images/slide8.avif);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
